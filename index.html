@@ -65,8 +65,8 @@ body.sub .top .back{display:inline-flex}
     <rect width="1000" height="900" fill="#0b0a33"/>
     <rect width="1000" height="900" fill="url(#glow)"/>
     <ellipse cx="300" cy="900" rx="520" ry="260" fill="url(#city)"/>
-    <circle cx="880" cy="620" r="560" fill="url(#globe)"/>
-    <circle cx="880" cy="620" r="560" fill="none" stroke="url(#rim)" stroke-width="3"/>
+    <circle cx="1180" cy="760" r="820" fill="url(#globe)"/>
+    <circle cx="1180" cy="760" r="820" fill="none" stroke="url(#rim)" stroke-width="3"/>
     <g id="net" stroke="#9fb9ff" stroke-opacity=".16" stroke-width="1" fill="none"></g>
     <g id="dots"></g>
   </svg>
@@ -77,7 +77,7 @@ body.sub .top .back{display:inline-flex}
     <h2 class="ttl">Chef de projet SI / MOE<br>Banque &amp; grands groupes internationaux</h2>
     <p class="tag">Du recueil des besoins à la mise en production,<br>je fais le lien entre métiers, équipes techniques et éditeurs.</p>
     <div class="bs">
-      <a class="btn" href="CV_Jean-Gerard_HOUNKANRIN_Chef_de_projet_SI.pdf">Télécharger mon CV</a>
+      <a class="btn" href="#cv">Voir mon CV</a>
       <a class="btn" href="https://www.linkedin.com/in/jeangerardh" target="_blank" rel="noopener">Mon profil LinkedIn</a>
       <a class="btn" href="#contact">Me contacter</a>
     </div>
@@ -90,32 +90,38 @@ body.sub .top .back{display:inline-flex}
 .panel>*{position:relative}
 .panel .skyl{position:absolute;left:0;right:0;bottom:0;width:100%;height:46%;opacity:.55}
 .panel h2{font-size:clamp(28px,4.2vw,36px);margin-bottom:16px}
+.panel{background-color:#1b1660}
+.panel>p{font-family:Arial,Helvetica,sans-serif;font-size:17px}
 .panel>p{font-weight:700;max-width:60ch;margin:0 auto 28px;color:#fff}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:10px;max-width:720px;margin:0 auto}
-.tile{display:block;background:var(--btn);color:#fff;text-decoration:none;padding:14px 16px;border-radius:2px;text-align:center}
+.acc{font:700 15px Arial,Helvetica,sans-serif!important;margin:0 auto 14px!important}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,135px));gap:8px;justify-content:center}
+@media(max-width:480px){.tiles{grid-template-columns:repeat(2,minmax(0,150px))}}
+.tile{display:flex;align-items:center;justify-content:center;min-height:44px;background:var(--btn);color:#fff;text-decoration:none;padding:6px 10px;border-radius:2px;font:700 14.5px Arial,Helvetica,sans-serif}
 .tile:hover{background:var(--btnh)}
-.tile b{display:block;font:700 16px Arial,Helvetica,sans-serif}
-.tile span{display:block;font-size:13.5px;color:#d6e2ff;margin-top:2px}
 </style>
 <section class="band" id="approche"><div class="panel">
   <svg class="skyl" viewBox="0 0 900 200" preserveAspectRatio="none" aria-hidden="true"><path fill="#0d0b2e" d="M0 200V130h40v-40h30v60h25V70h45v80h20v-50h35v100h30V40h50v110h25V95h40v55h30V60h45v90h20v-70h35v120h25V85h50v65h30v-45h40v95h35V50h40v100h25V110h45v90z"/><g fill="#ffcf7a" opacity=".7"><rect x="152" y="80" width="4" height="4"/><rect x="235" y="60" width="4" height="4"/><rect x="250" y="95" width="4" height="4"/><rect x="420" y="80" width="4" height="4"/><rect x="610" y="100" width="4" height="4"/><rect x="760" y="70" width="4" height="4"/><rect x="775" y="110" width="4" height="4"/></g></svg>
   <h2>Découvrez mon approche</h2>
   <p>Une expérience construite en production bancaire, puis en pilotage de projets SI dans un grand groupe international. Double compétence MOA/MOE, formé à la méthode Prince2.</p>
+  <p class="acc">Accédez directement aux informations qui vous intéressent :</p>
   <div class="tiles" id="tiles"></div>
 </div></section>
 
 <style>
-.faqp{background:linear-gradient(180deg,#141050,#201a63)}
+.faqp{background:radial-gradient(ellipse 80% 40% at 60% 100%,#4a3a9a99,transparent 70%),linear-gradient(180deg,#141050,#211b66)}
+.faqp .trail{position:absolute;left:0;right:0;bottom:0;width:100%;height:55%;opacity:.5}
 .faq{max-width:700px;margin:0 auto;text-align:left}
-.faq details{border-bottom:1px solid var(--line)}
-.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:16px 0;font-weight:700;font-size:16.5px}
+.faq{margin-top:34px!important}
+.faq details{border:0}
+.faq summary{cursor:pointer;list-style:none;display:flex;gap:12px;padding:9px 0;font:700 15.5px Arial,Helvetica,sans-serif}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-size:22px;line-height:1}
-.faq details[open] summary::after{content:"–"}
-.faq p{margin:0 0 16px;color:var(--mute)}
+.faq summary::before{content:"";flex:none;margin-top:6px;border-left:8px solid #cfd8ff;border-top:5px solid transparent;border-bottom:5px solid transparent;height:0;transition:transform .2s}
+.faq details[open] summary::before{transform:rotate(90deg)}
+.faq p{margin:0 0 12px 20px;color:var(--mute);text-align:left}
 </style>
-<section class="band" id="faq"><div class="panel faqp">
-  <h2>FAQ</h2>
+<section class="band" id="faq"><div class="panel faqp"><svg class="trail" viewBox="0 0 900 300" preserveAspectRatio="none" aria-hidden="true"><path d="M-20 300C200 230 420 200 940 120" stroke="#9fb4ff" stroke-width="3" fill="none" opacity=".5"/><path d="M-20 290C230 225 470 205 940 140" stroke="#ffc677" stroke-width="2" fill="none" opacity=".45"/><path d="M-20 310C260 250 500 230 940 170" stroke="#ffffff" stroke-width="1.5" fill="none" opacity=".35"/><path fill="#0d0b2e" opacity=".8" d="M0 170h30v-50h22v50h18V90h30v80h14v-40h26v40h20V60h28v110h16V120h30v50h40V80h24v90h22v-60h30v60h300V100h26v70h20V70h30v100h16v-50h28v50h30V40h24v130h40V110h30v60H900v130H0z"/></svg>
+  <h2>Questions fréquentes</h2>
+  <p>Quelques réponses sur le poste que je recherche et sur mon parcours.</p>
   <div class="faq" id="faql"></div>
 </div></section>
 
@@ -123,12 +129,18 @@ body.sub .top .back{display:inline-flex}
 .ctap{background:radial-gradient(ellipse 70% 90% at 50% 110%,#3a5bd0aa,transparent 70%),linear-gradient(180deg,#120e48,#1d1866)}
 .ctap .bs{margin-top:0}
 .ctap small{display:block;margin-top:18px;color:var(--mute);font-size:14.5px}
+.ctap .q{font:700 clamp(17px,2.2vw,20px)/1.4 Syne,sans-serif!important;max-width:42ch!important;margin:30px auto 40px!important}
+.ff{margin-top:44px;color:#d6dcf5;font-family:Arial,Helvetica,sans-serif}
+.ff p{margin:0 0 14px;font-size:16px}
+.ff .lg{font-size:14px;font-weight:700}.ff .lg a{color:#fff}
+.ff .cp{font-size:13.5px;margin:0}
 </style>
 <section class="band" id="contact" style="padding-bottom:40px"><div class="panel ctap">
   <h2>Travaillons ensemble</h2>
-  <p>Vous recrutez un chef de projet SI, MOE ou applicatif en Île-de-France ? Échangeons sur votre projet et sur ce que je peux y apporter.</p>
+  <p class="q">Un projet SI à piloter, une recette à sécuriser ou une mise en production à coordonner ?</p>
   <div class="bs"><a class="btn" href="mailto:jeangerardhounkanrin@gmail.com">Me contacter par e-mail</a><a class="btn" href="https://www.linkedin.com/in/jeangerardh" target="_blank" rel="noopener">Échanger sur LinkedIn</a></div>
   <small>jeangerardhounkanrin@gmail.com</small>
+  <div class="ff"><p>Jean-Gérard Hounkanrin • Chef de projet SI / MOE • Île-de-France</p><p class="lg"><a href="#mentions">Mentions légales</a> | <a href="#confidentialite">Politique de confidentialité</a></p><p class="cp">© 2026 Jean-Gérard Hounkanrin. Tous droits réservés.</p></div>
 </div></section>
 </div>
 
@@ -163,6 +175,19 @@ body.sub .top .back{display:inline-flex}
 .n h3{font-size:18.5px;margin:6px 0 2px}
 .n .d{color:#8fb4ff;font-weight:600;font-size:14.5px;margin-bottom:8px}
 .n p{margin:0;color:var(--mute);font-size:15.5px}
+.cvt{font:700 clamp(20px,2.8vw,26px) Syne,sans-serif;color:#8fb4ff;margin:0 0 6px}
+.kw{font-weight:600;color:#fff;margin:0}
+.cvl{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.cvl li{background:#ffffff0f;border-left:3px solid var(--ring);padding:12px 16px;color:var(--mute)}
+.cvl b{color:#fff}
+.job{border-top:1px solid var(--line);padding:22px 0}
+.job h3{font-size:18.5px;margin-bottom:4px}
+.job .m{color:#8fb4ff;font-weight:600;font-size:14.5px}
+.chips{font-size:14px;color:#fff;background:#ffffff14;display:inline-block;padding:4px 10px;margin:10px 0 12px}
+.job dl{display:grid;grid-template-columns:110px minmax(0,1fr);gap:6px 16px;margin:0}
+.job dt{font-weight:700}.job dd{margin:0;color:var(--mute)}
+@media(max-width:560px){.job dl{grid-template-columns:minmax(0,1fr)}.job dd{margin-bottom:6px}}
+@media print{body{display:none}}
 .foot{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:36px}
 </style>
 <div class="pgw" id="pages"></div>
@@ -172,13 +197,13 @@ body.sub .top .back{display:inline-flex}
 <style>
 footer{background:var(--bg);color:var(--mute);font-size:14px;padding:22px 16px;text-align:center}
 </style>
-<footer>Jean-Gérard Hounkanrin · Chef de projet SI / MOE · Île-de-France · © 2026</footer>
+
 
 <script>
 {
 const ns='http://www.w3.org/2000/svg',n=document.getElementById('net'),d=document.getElementById('dots');
 let s=7;const r=()=>(s=(s*9301+49297)%233280)/233280;
-const pts=[];for(let i=0;i<70;i++){const a=Math.PI*(0.62+r()*0.9),k=Math.sqrt(r())*540;pts.push([880+Math.cos(a)*k,620+Math.sin(a)*k*0.98])}
+const pts=[];for(let i=0;i<70;i++){const a=Math.PI*(0.75+r()*0.75),k=Math.sqrt(r())*800;pts.push([1180+Math.cos(a)*k,760+Math.sin(a)*k*0.98])}
 for(let i=0;i<30;i++)pts.push([r()*1000,r()*520]);
 pts.forEach((p,i)=>{const c=document.createElementNS(ns,'circle');c.setAttribute('cx',p[0]);c.setAttribute('cy',p[1]);c.setAttribute('r',i<70?(r()*2+1):(r()*1.2+.4));c.setAttribute('fill',i<70?(r()<.5?'#ffc677':'#cfe0ff'):'#ffffff');c.setAttribute('opacity',(.45+r()*.5).toFixed(2));d.appendChild(c)});
 for(let i=0;i<18;i++){const a=pts[Math.floor(r()*70)],b=pts[Math.floor(r()*70)];const p=document.createElementNS(ns,'path');const mx=(a[0]+b[0])/2,my=Math.min(a[1],b[1])-20-r()*40;p.setAttribute('d',`M${a[0]} ${a[1]}Q${mx} ${my} ${b[0]} ${b[1]}`);n.appendChild(p)}
@@ -270,6 +295,90 @@ const P=[
 <p class="lead" style="margin:0">Français courant · Anglais B2</p>`}
 ];
 
+const X=[
+{id:"cv",t:"Mon CV",h:`
+<span class="tag">CV en ligne</span>
+<h1>Jean-Gérard Hounkanrin</h1>
+<p class="cvt">Chef de projet SI / MOE</p>
+<p class="lead" style="margin-bottom:10px">Disponible au 1er janvier 2027 · CDI · Île-de-France</p>
+<p class="kw">Projets SI • Recette et mise en production • Core banking • Production applicative • Intégration API</p>
+
+<h2>Résumé</h2>
+<p class="lead" style="margin:0">Chef de projet SI avec une expérience significative en production applicative, en banque et en grand groupe international. Je fais le lien entre métiers, équipes techniques et éditeurs, du recueil des besoins jusqu'à la production : sélection de solutions (6 éditeurs évalués), recette, 2 à 4 mises en production par mois sur Oracle FLEXCUBE (disponibilité supérieure à 99 %), 8 projets IT et digitaux coordonnés. Double compétence MOA/MOE, formé à la méthode Prince2.</p>
+
+<h2>Compétences clés</h2>
+<ul class="cvl">
+<li>Pilotage de projets SI et coordination des parties prenantes (métiers, IT, éditeurs)</li>
+<li>Recueil des besoins, analyse fonctionnelle et recette / UAT</li>
+<li>Mises en production, gouvernance (COPIL) et gestion des risques</li>
+<li>Production applicative et core banking (Oracle FLEXCUBE), incidents N2/N3, SLA et KPI</li>
+<li>Intégration applicative et échanges API (paiement, services digitaux)</li>
+<li>Conduite du changement, formation et accompagnement des utilisateurs</li>
+<li>Outils : Jira, MS Project, Power BI, SharePoint, ServiceNow, SQL, Microsoft 365</li>
+</ul>
+
+<h2>Expérience professionnelle</h2>
+<article class="job">
+<h3>Assistant chef de projet applicatif MOE</h3>
+<div class="m">CFAO Group (22 000+ collaborateurs) · Boulogne-Billancourt · Septembre 2025 – Septembre 2026</div>
+<p class="chips">6+ projets SI internationaux · Recette · Reporting · Sélection d'éditeurs</p>
+<dl><dt>Contexte</dt><dd>Projets SI transverses d'un groupe international (50+ pays) : site institutionnel, digitalisation de la fonction juridique, gestion des identités et des accès, reporting extra-financier et Assurance.</dd>
+<dt>Mission</dt><dd>Coordonner les équipes métiers, techniques et UX/UI sur la refonte du site institutionnel (cadrage, appel d'offres, soutenances) ; recueillir les besoins, réaliser l'analyse SWOT et l'analyse des risques du projet juridique ; réaliser la recette fonctionnelle de l'IAM et des campagnes de reporting ENABLON ; alimenter les COPIL et le reporting projet.</dd>
+<dt>Résultats</dt><dd>Site institutionnel mis en production après 6 mois ; solution juridique sélectionnée parmi 6 éditeurs et contrat signé ; recette IAM sur 20+ scénarios pour 20 000+ utilisateurs ; campagnes de reporting ENABLON réalisées dans les délais pour 500+ contributeurs.</dd></dl>
+</article>
+<article class="job">
+<h3>Core Banking Production Support Engineer · Gestionnaire applicatif bancaire</h3>
+<div class="m">NSIA Banque · Bénin, Togo, Sénégal · Septembre 2023 – Septembre 2024</div>
+<p class="chips">Oracle FLEXCUBE · 3 filiales · Disponibilité &gt; 99 % · SLA &gt; 95 %</p>
+<dl><dt>Contexte</dt><dd>Exploitation du core banking Oracle FLEXCUBE de 3 filiales bancaires : traitements EOD/EOM/EOY, incidents N2/N3, mises en production et évolutions.</dd>
+<dt>Mission</dt><dd>Assurer le maintien en condition opérationnelle ; traiter les incidents N2/N3 avec l'infrastructure, les DBA et le partenaire Oracle ; coordonner 2 à 4 mises en production par mois entre équipes techniques et métiers ; suivre 25 évolutions avec les métiers, l'IT, Oracle et l'Audit informatique ; réaliser les tests UAT ; suivre 5+ KPI ; documenter les scripts et procédures d'exploitation.</dd>
+<dt>Résultats</dt><dd>Disponibilité supérieure à 99 % ; SLA respectés à plus de 95 % ; traitements EOD/EOM/EOY réussis à plus de 99 % ; mises en production sécurisées chaque mois.</dd></dl>
+</article>
+<article class="job">
+<h3>Assistant chef de projet IT &amp; Digital · Senior IT &amp; Digital Support</h3>
+<div class="m">UBA Bank · Bénin · Mai 2015 – Septembre 2023</div>
+<p class="chips">8 projets IT et digitaux · 16+ agences · 200+ postes · Délais respectés &gt; 95 %</p>
+<dl><dt>Contexte</dt><dd>Projets IT et digitaux de la banque : 16+ agences et 20+ bureaux de direction, 200+ postes et 5 à 10 applications métiers à maintenir.</dd>
+<dt>Mission</dt><dd>Coordonner 8 projets IT et digitaux (6 à 10 parties prenantes) ; encadrer une équipe de 3 développeurs (planning, formation, recrutement) ; intégrer des solutions de paiement et de services digitaux (GUCE, BestCash, UAC/UP Fees, banquier virtuel LÉO) : recettes fonctionnelles, validation des échanges API ; assurer le support applicatif (30 à 100 tickets par mois).</dd>
+<dt>Résultats</dt><dd>Délais respectés à plus de 95 % ; adoption supérieure à 85 % ; 95 % de résolution ; -20 % d'incidents récurrents ; 20+ procédures documentées.</dd></dl>
+</article>
+<p class="lead" style="margin:18px 0 0">Le détail des missions est présenté dans la page <a href="#references">Références projets</a>.</p>
+
+<h2>Formation</h2>
+<ul class="cvl">
+<li><b>2024 – 2026</b> · Master Expert en Informatique et Systèmes d'Information (EPSI Paris)</li>
+<li><b>2026</b> · Gestion de projet avec l'IA : le guide complet (Udemy)</li>
+<li><b>2020</b> · Formation Prince2 Foundation &amp; Practitioner (Oo2 France)</li>
+<li><b>2012</b> · Licence professionnelle en Systèmes, Réseaux et Sécurité (ESGIS Bénin)</li>
+</ul>
+
+<h2>Secteurs d'activité</h2>
+<p class="lead" style="margin:0">Banque-finance · Assurance (reporting) · Grands groupes internationaux</p>
+
+<h2>Langues et centres d'intérêt</h2>
+<ul class="cvl">
+<li><b>Langues</b> · Français courant, anglais B2</li>
+<li><b>Centres d'intérêt</b> · Football (5 ans en club, compétitions dans 4+ villes), running (Course des Héros, relais en équipe de 4)</li>
+</ul>`},
+{id:"mentions",t:"Mentions légales",h:`
+<span class="tag">Informations légales</span>
+<h1>Mentions légales</h1>
+<h2>Éditeur du site</h2>
+<p class="lead" style="margin:0">Jean-Gérard Hounkanrin, particulier.<br>Contact : jeangerardhounkanrin@gmail.com</p>
+<h2>Hébergement</h2>
+<p class="lead" style="margin:0">GitHub Pages, service de GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+<h2>Propriété intellectuelle</h2>
+<p class="lead" style="margin:0">Les textes et la photographie de ce site appartiennent à Jean-Gérard Hounkanrin. Toute reproduction sans autorisation est interdite.</p>`},
+{id:"confidentialite",t:"Politique de confidentialité",h:`
+<span class="tag">Données personnelles</span>
+<h1>Politique de confidentialité</h1>
+<h2>Données collectées</h2>
+<p class="lead" style="margin:0">Ce site ne contient ni formulaire, ni compte utilisateur, ni outil de mesure d'audience. Il ne dépose aucun cookie.</p>
+<h2>Services tiers</h2>
+<p class="lead" style="margin:0">Les polices de caractères sont chargées depuis Google Fonts : votre adresse IP est alors transmise à Google. L'hébergeur (GitHub Pages) peut conserver des journaux techniques de connexion.</p>
+<h2>Contact</h2>
+<p class="lead" style="margin:0">Si vous m'écrivez par e-mail ou sur LinkedIn, vos coordonnées servent uniquement à vous répondre. Pour toute demande : jeangerardhounkanrin@gmail.com</p>`}
+];
 const R=[
 ["Industrialisation de la fonction juridique","CFAO Group · 2025 – 2026","Transformation digitale de la Direction juridique : 50+ juristes dans 50+ pays, 4 divisions, feuille de route de 15 mois en 3 lots.","Recueil des besoins, analyse des processus, soutenances de 6 éditeurs et matrice SWOT, analyse des risques, planning et jalons, préparation du kick-off.","Solution sélectionnée et contrat signé ; programme entré en phase de déploiement."],
 ["IAM : gestion des identités et des accès","CFAO Group · 2025 – 2026","Déploiement d'une solution IAM pour 20 000+ utilisateurs, 15+ applications et 50+ profils d'habilitation, en 6 mois.","Conception et exécution de 20+ scénarios de recette, qualification des anomalies, validation des correctifs et des guides utilisateurs.","Habilitations centralisées ; mise en production sécurisée ; meilleure traçabilité des accès."],
@@ -302,9 +411,9 @@ const F=[
 ["Quelle est votre formation ?","Un Master Expert en Informatique et Systèmes d'Information (EPSI Paris, RNCP niveau 7, 2024 – 2026) et une formation Prince2 Foundation & Practitioner (2020)."]];
 
 const foot=`<div class="foot"><a class="btn" href="#accueil">← Retour accueil</a><a class="btn p" href="#contact">Me contacter</a></div>`;
-document.getElementById('tiles').innerHTML=P.map(p=>`<a class="tile" href="#${p.id}"><b>${p.t}</b><span>${p.d}</span></a>`).join('');
+document.getElementById('tiles').innerHTML=P.map(p=>`<a class="tile" href="#${p.id}">${p.t}</a>`).join('');
 document.getElementById('faql').innerHTML=F.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join('');
-document.getElementById('pages').innerHTML=P.map(p=>`<div class="view" id="v-${p.id}"><section class="card pg">${p.h}${foot}</section></div>`).join('');
+document.getElementById('pages').innerHTML=P.concat(X).map(p=>`<div class="view" id="v-${p.id}"><section class="card pg">${p.h}${foot}</section></div>`).join('');
 document.getElementById('refs').innerHTML=R.map(r=>`<article class="ref"><h3>${r[0]}</h3><div class="m">${r[1]}</div><dl><dt>Contexte</dt><dd>${r[2]}</dd><dt>Mon rôle</dt><dd>${r[3]}</dd><dt>Résultat</dt><dd>${r[4]}</dd></dl></article>`).join('');
 document.getElementById('refs2').innerHTML=R2.map(r=>`<article class="ref"><h3>${r[0]}</h3><dl><dt>Contenu</dt><dd>${r[1]}</dd></dl></article>`).join('');
 document.getElementById('jobs').innerHTML=J.map(j=>`<div class="n"><i>${j[0]}</i><h3>${j[3]}</h3><div class="d">${j[1]} · ${j[2]}</div><p>${j[4]}</p></div>`).join('');
@@ -312,7 +421,7 @@ document.getElementById('jobs').innerHTML=J.map(j=>`<div class="n"><i>${j[0]}</i
 const home=['accueil','approche','faq','contact'];
 function show(){
   const h=location.hash.slice(1)||'accueil';
-  const page=P.some(p=>p.id===h)?h:'accueil';
+  const page=P.concat(X).some(p=>p.id===h)?h:'accueil';
   document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+page));
   document.body.classList.toggle('sub',page!=='accueil');
   if(page==='accueil'&&h!=='accueil'){const el=document.getElementById(h);if(el)el.scrollIntoView();}else window.scrollTo(0,0);
